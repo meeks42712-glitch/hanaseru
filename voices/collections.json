@@ -1,0 +1,33 @@
+[
+  {
+    "id": "tofugu",
+    "lang": "ja",
+    "name": "Tofugu",
+    "kind": null,
+    "accent": "ja-JP",
+    "speaker": {
+      "en": "Two native speakers: a man with a Tokyo accent and a woman with a Kansai accent. 98 words so far.",
+      "ja": "{日本語|にほんご}を{話|はな}すふたり。{東京|とうきょう}の{話|はな}しかたの{男性|だんせい}と、{関西|かんさい}の{話|はな}しかたの{女性|じょせい}。いまは98このことば。"
+    },
+    "source": "Japanese vocabulary pronunciation audio",
+    "sourceUrl": "https://github.com/tofugu/japanese-vocabulary-pronunciation-audio",
+    "makers": [
+      {
+        "name": "Tofugu",
+        "url": "https://www.tofugu.com"
+      },
+      {
+        "name": "WaniKani",
+        "url": "https://www.wanikani.com"
+      }
+    ],
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "allows": "Website and commercial use, with credit. Edited recordings must keep the same licence.",
+    "changes": {
+      "en": "files renamed, sound untouched",
+      "ja": "ファイルの{名前|なまえ}だけ。{音|おと}はそのまま"
+    },
+    "sample": "世界"
+  }
+]
